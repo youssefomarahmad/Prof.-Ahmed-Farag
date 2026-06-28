@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Details | Professor Ahmed Farag</title>
+  
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  
+  <style>
+    /* Book Detail Specific Overrides */
+    .book-detail-hero {
+      padding-top: 140px;
+      padding-bottom: 80px;
+      border-bottom: 1px solid var(--border);
+    }
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 0.7fr 1.3fr;
+      gap: 60px;
+      align-items: flex-start;
+    }
+    .detail-cover-wrapper {
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .detail-cover {
+      width: 100%;
+      aspect-ratio: 2/3;
+      object-fit: cover;
+    }
+    .chapter-list {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .chapter-item {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 20px;
+      border-radius: 4px;
+      box-shadow: var(--shadow);
+    }
+    .chapter-num {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+    .chapter-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 30px;
+    }
+    .back-btn:hover {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Sticky Header / Navbar -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="lang-en font-serif">Prof. Ahmed Farag</span>
+        <span class="lang-ar">أ.د. أحمد فرج</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html#biography" class="nav-link">
+          <span class="lang-en">Biography</span>
+          <span class="lang-ar">السيرة الذاتية</span>
+        </a>
+        <a href="index.html#publications" class="nav-link">
+          <span class="lang-en">Publications</span>
+          <span class="lang-ar">الأبحاث</span>
+        </a>
+        <a href="index.html#books" class="nav-link">
+          <span class="lang-en">Books</span>
+          <span class="lang-ar">الكتب</span>
+        </a>
+        <a href="index.html#contact" class="nav-link">
+          <span class="lang-en">Contact</span>
+          <span class="lang-ar">الاتصال</span>
+        </a>
+      </nav>
+
+      <div class="nav-controls">
+        <!-- Language Switcher -->
+        <button id="lang-switch" class="control-btn" aria-label="Switch Language">
+          <i class="fa-solid fa-globe"></i>
+          <span style="font-size: 0.8rem; margin-left: 5px;" class="lang-en">AR</span>
+          <span style="font-size: 0.8rem; margin-right: 5px;" class="lang-ar">EN</span>
+        </button>
+        
+        <!-- Dark Mode Toggle -->
+        <button id="theme-switch" class="control-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Book Detail Section -->
+  <main class="book-detail-hero">
+    <div class="container">
+      
+      <!-- Back Button -->
+      <a href="index.html#books" class="back-btn">
+        <span class="lang-en"><i class="fa-solid fa-arrow-left"></i> Back to Homepage</span>
+        <span class="lang-ar"><i class="fa-solid fa-arrow-right"></i> العودة للرئيسية</span>
+      </a>
+
+      <!-- Coloproctology Book Details -->
+      <div id="book-coloproctology" class="detail-grid">
+        <div class="detail-cover-wrapper">
+          <img src="file:///C:/Users/IT/.gemini/antigravity/brain/e15b1156-fee0-4f8e-bba9-88218aa0d11a/book_cover_english_1782607787706.jpg" alt="Integrated Coloproctology Cover" class="detail-cover">
+        </div>
+        <div>
+          <span class="lang-en" style="color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Medical Monograph</span>
+          <span class="lang-ar" style="color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">دراسة طبية مرجعية</span>
+          
+          <h1 class="font-serif" style="font-size: 2.8rem; margin-top: 10px; margin-bottom: 20px;">
+            <span class="lang-en">Integrated Coloproctology: A new theory in Anorectal physiology</span>
+            <span class="lang-ar">جراحة الشرج والقولون المتكاملة: نظرية جديدة في وظائف الشرج والمستقيم</span>
+          </h1>
+
+          <div style="margin-bottom: 30px; border-bottom: 1px solid var(--border); padding-bottom: 20px;">
+            <p><strong><span class="lang-en">Publisher:</span><span class="lang-ar">الناشر:</span></strong> Lambert Academic Publishing (2012)</p>
+            <p><strong><span class="lang-en">Available on:</span><span class="lang-ar">متوفر في:</span></strong> Amazon.com, MoreBooks.com</p>
+          </div>
+
+          <h3 class="font-serif" style="font-size: 1.6rem; margin-bottom: 15px;">
+            <span class="lang-en">Synopsis & Key Theories</span>
+            <span class="lang-ar">ملخص الكتاب والنظريات الرئيسية</span>
+          </h3>
+          
+          <p style="margin-bottom: 20px; font-size: 1.1rem; line-height: 1.8;">
+            <span class="lang-en">In this landmark work, Professor Ahmed Farag outlines the mechanical principles of defecation. Instead of relying solely on qualitative descriptions, the book proposes mathematical representations of pelvic floor behaviors. By integrating fluid dynamics laws—specifically the Hagen-Poiseuille equation—this textbook explains how sphincteric pressures, bowel volume, and opening angles regulate bowel motions, offering a new structural framework for surgeons treating fecal incontinence and constipation.</span>
+            <span class="lang-ar">في هذا العمل العلمي الرائد، يوضح الأستاذ الدكتور أحمد فرج المبادئ الميكانيكية لعملية الإخراج. بدلاً من الاعتماد فقط على الأوصاف الوصفية، يقدم الكتاب صياغات رياضية لحركة قاع الحوض. ومن خلال دمج قوانين ديناميكا السوائل - وخاصة معادلة هاجن-بوازوي - يشرح الكتاب كيف تنظم ضغوط العضلات العاصرة وحجم الأمعاء زوايا الإخراج، مما يوفر إطارًا جديدًا للجراحين لعلاج السلس البولي والبرازي والإمساك المزمن.</span>
+          </p>
+
+          <h3 class="font-serif" style="font-size: 1.6rem; margin-top: 40px; margin-bottom: 15px;">
+            <span class="lang-en">Key Chapters</span>
+            <span class="lang-ar">الفصول الرئيسية</span>
+          </h3>
+
+          <div class="chapter-list">
+            <div class="chapter-item">
+              <div class="chapter-num">Chapter 01</div>
+              <div class="chapter-title">
+                <span class="lang-en">Fluid Mechanics in Biological Systems</span>
+                <span class="lang-ar">ميكانيكا السوائل في الأنظمة البيولوجية</span>
+              </div>
+            </div>
+            <div class="chapter-item">
+              <div class="chapter-num">Chapter 02</div>
+              <div class="chapter-title">
+                <span class="lang-en">The Flow Equation: Modeling Anal Evacuation</span>
+                <span class="lang-ar">معادلة التدفق: نمذجة الإخراج الشرجي</span>
+              </div>
+            </div>
+            <div class="chapter-item">
+              <div class="chapter-num">Chapter 03</div>
+              <div class="chapter-title">
+                <span class="lang-en">Clinical Validation & Diagnostic Manometry</span>
+                <span class="lang-ar">التحقق الإكلينيكي وقياس ضغط الشرج التشخيصي</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Methodology Book Details -->
+      <div id="book-methodology" class="detail-grid" style="display: none;">
+        <div class="detail-cover-wrapper">
+          <img src="file:///C:/Users/IT/.gemini/antigravity/brain/e15b1156-fee0-4f8e-bba9-88218aa0d11a/book_cover_arabic_1782607798515.jpg" alt="Methodology Cover" class="detail-cover">
+        </div>
+        <div>
+          <span class="lang-en" style="color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Sociological & Academic Monograph</span>
+          <span class="lang-ar" style="color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">دراسة سوسيولوجية وأكاديمية</span>
+          
+          <h1 class="font-serif" style="font-size: 2.8rem; margin-top: 10px; margin-bottom: 20px;">
+            <span class="lang-en">Methodology and Contemporary National Problems</span>
+            <span class="lang-ar">المنهجية والمشكلات القومية المعاصرة</span>
+          </h1>
+
+          <div style="margin-bottom: 30px; border-bottom: 1px solid var(--border); padding-bottom: 20px;">
+            <p><strong><span class="lang-en">Publisher:</span><span class="lang-ar">الناشر:</span></strong> Madbouly Press / دار مدبولي للنشر (2007)</p>
+            <p><strong><span class="lang-en">Language:</span><span class="lang-ar">لغة الكتاب:</span></strong> Arabic / اللغة العربية</p>
+          </div>
+
+          <h3 class="font-serif" style="font-size: 1.6rem; margin-bottom: 15px;">
+            <span class="lang-en">Synopsis</span>
+            <span class="lang-ar">نبذة عن الكتاب</span>
+          </h3>
+          
+          <p style="margin-bottom: 20px; font-size: 1.1rem; line-height: 1.8;">
+            <span class="lang-en">Published in 2007 by the historic Madbouly Press in Cairo, this academic monograph addresses structural problems in research methodology. Professor Farag outlines how systematic thinking, empirical planning, and scientific frameworks are required to resolve development bottlenecks, administrative hurdles, and educational challenges in contemporary national institutions.</span>
+            <span class="lang-ar">نُشر هذا الكتاب في عام 2007 عن دار مدبولي العريقة بالقاهرة، وتتناول هذه الدراسة المشكلات الهيكلية في منهجية البحث العلمي. يوضح البروفيسور فرج كيف أن التفكير المنظم والتخطيط التجريبي والأطر العلمية مطلوبة لحل اختناقات التنمية والعقبات الإدارية والتحديات التعليمية في المؤسسات القومية المعاصرة.</span>
+          </p>
+
+          <h3 class="font-serif" style="font-size: 1.6rem; margin-top: 40px; margin-bottom: 15px;">
+            <span class="lang-en">Key Subjects Covered</span>
+            <span class="lang-ar">أبرز الموضوعات التي يغطيها الكتاب</span>
+          </h3>
+
+          <div class="chapter-list">
+            <div class="chapter-item">
+              <div class="chapter-num">Section 01</div>
+              <div class="chapter-title">
+                <span class="lang-en">The Philosophy of Science and Research Structure</span>
+                <span class="lang-ar">فلسفة العلم وهيكلية البحوث</span>
+              </div>
+            </div>
+            <div class="chapter-item">
+              <div class="chapter-num">Section 02</div>
+              <div class="chapter-title">
+                <span class="lang-en">Administrative Obstacles in Higher Education</span>
+                <span class="lang-ar">العقبات الإدارية في التعليم العالي</span>
+              </div>
+            </div>
+            <div class="chapter-item">
+              <div class="chapter-num">Section 03</div>
+              <div class="chapter-title">
+                <span class="lang-en">Strategic Methodological Solutions for Development</span>
+                <span class="lang-ar">الحلول المنهجية الاستراتيجية للتنمية والتطوير</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" style="padding: 40px 0 20px;">
+    <div class="container" style="text-align: center;">
+      <p style="font-size: 0.85rem; color: rgba(255, 255, 255, 0.5);">
+        &copy; 2026 Professor Ahmed Farag. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="book-detail.js"></script>
+</body>
+</html>
